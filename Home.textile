@@ -32,10 +32,10 @@ h3. Статус API
 
 |_.Method|_.URI|_.Status|_.Page Link|
 |GET|/api/client/web/1.0/address/address|**experimental**|[[Поиск адреса]]|
-|GET|/api/client/web/1.0/address/nearest|**experimental**| [[Поиск адресной точки]]|
-|GET|/api/client/web/1.0/address/point|**experimental**| [[Поиск адреса по координатам]]|
-|GET|/api/client/web/1.0/tariff/options|**experimental**| [[Получение опций тарифа]]|
-|POST|/api/client/web/1.0/order/estimate|**experimental**| [[Предварительная оценка заказа]]|
+|GET|/api/client/web/1.0/address/point|**experimental**|[[Поиск адресной точки]]|
+|GET|/api/client/web/1.0/address/nearest|**experimental**|[[Поиск адреса по координатам]]|
+|GET|/api/client/web/1.0/tariff/options|**experimental**|[[Получение опций тарифа]]|
+|POST|/api/client/web/1.0/order/estimate|**experimental**|[[Предварительная оценка заказа]]|
 |POST|/api/client/web/1.0/order/submit|**experimental**|[[Заведение заказа]]|
 |GET|/api/client/web/1.0/order/confirm|**experimental**|[[Подтверждение заказа]]|
 |GET|/api/client/web/1.0/order/status|**experimental**|[[Получение статуса заказа]]|
