@@ -1,0 +1,62 @@
+h1. Поиск адреса
+
+----
+
+*Метод*: GET
+*URI*: /api/client/web/1.0/address/address
+
+h3. URI параметры
+
+|_.Name|_.Type|_.Required|_.Description|
+|pattern|string|true|Аргумент для полнотекстового поиска|
+|parent|number|false|ID родительского адресного объекта|
+
+----
+
+h2. Ответ
+
+*Content-Type*: application/json; charset=utf-8
+*Body*: Массив объектов Address.
+
+h3. Address
+
+|_.Name|_.Type|_.Required|_.Description|
+|level|array AddressLevel|true|Адрес и его родители (в порядке от потомка к родителю)|
+|priority|number|false|Приоритет|
+|point|object Point|false|Адресная точка с координатами|
+
+h3. AddressLevel
+
+|_.Name|_.Type|_.Required|_.Description|
+|id|number|true|ID адресного объекта|
+|type|number|true|Тип адресного объекта|
+|name|string|true|Имя адресного объекта|
+|prefix|string|true|Префикс имени адресного объекта|
+
+Типы:
+0 - Страна
+1 - Регион
+2 - Автономный округ
+3 - Область
+4 - Город
+5 - Район города
+6 - Населенный пункт
+7 - Улица
+
+h3. Point
+
+|_.Name|_.Type|_.Required|_.Description|
+|id|number|true|ID адресной точки|
+|info|object PointInfo|true|Опциональные информационные данные по точке|
+|coordinates|object GeoJSON::Point|false|Координаты в формате "GeoJSON":http://geojson.org/geojson-spec.html|
+
+h3. PointInfo
+
+|_.Name|_.Type|_.Required|_.Description|
+|alias|string|false|Алиас точки|
+|house|string|false|Номер дома, включающий в себя буквы и дроби|
+|housing|string|false|Номер корпуса дома|
+|building|string|false|Номер строения|
+|lit|string|false|Литера|
+|porch|string|false|Подъезд|
+|flat|string|false|Квартира|
