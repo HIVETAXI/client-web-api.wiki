@@ -1,0 +1,13 @@
+*Метод*: GET
+*URI*: /api/client/web/1.0/address/nearest
+
+h3. URI параметры
+
+|_.Name|_.Type|_.Required|_.Description|
+|lon|number|true|Долгота|
+|lat|number|true|Широта|
+
+h2. Ответ
+
+*Content-Type*: application/json; charset=utf-8
+*Body*: Массив объектов [[Address|Поиск-адреса#address]].
