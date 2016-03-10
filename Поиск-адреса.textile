@@ -78,6 +78,7 @@ h2. Пример
 
 Запрос:
 <pre><code>
+Hive-Context:29535421
 https://my-taxi.mydomain/api/client/web/1.0/address/address?pattern=ленина&parent=37717755
 </code></pre>
 
