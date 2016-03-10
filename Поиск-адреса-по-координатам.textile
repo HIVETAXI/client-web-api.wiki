@@ -7,10 +7,6 @@ h2. Формат запроса
 *Метод*: GET
 *URI*: /api/client/web/1.0/address/nearest
 
-h3. Headers
-
-|_.Name|_.Required|_.Description|
-
 h3. Параметры GET запроса
 
 |_.Name|_.Type|_.Required|_.Description|
