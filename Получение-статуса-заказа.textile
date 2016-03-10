@@ -40,3 +40,8 @@ h3. Car
 |model|string|true|Модель|
 |color|string|true|Цвет|
 |regNum|string|true|Регистрационный номер|
+
+h3. Коды ошибок
+
+|_.Code|_.Description|
+|-10007|Невалидный идентификатор заказа|
