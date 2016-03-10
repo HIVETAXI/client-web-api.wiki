@@ -23,6 +23,8 @@ h2. Пример
 
 Запрос:
 <pre><code>
+Hive-Context:29535421
+
 http://my-taxi.mydomain/api/client/web/1.0/address/nearest?lon=73.38815689086914&lat=54.95248426825581
 </code></pre>
 
