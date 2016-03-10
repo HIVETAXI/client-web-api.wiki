@@ -73,6 +73,6 @@ h3. ErrorObj
 <pre><code>
 {
     "code":-10001,
-    "message": "missing required parameter 'my-very-valueable-parameter'"
+    "message": "Missing required parameter 'my-very-valueable-parameter'"
 }
 </code></pre>
