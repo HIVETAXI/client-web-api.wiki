@@ -78,7 +78,7 @@ h2. Пример
 
 Запрос:
 <pre><code>
-http://my-taxi.mydomain/api/client/web/1.0/address/address?pattern=ленина&parent=37717755
+https://my-taxi.mydomain/api/client/web/1.0/address/address?pattern=ленина&parent=37717755
 </code></pre>
 
 Число из параметра parent (parent=37717755) ограничивает поиск адресов с помощью родительского объекта, напимер, указывающего на город
