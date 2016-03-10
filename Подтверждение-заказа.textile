@@ -5,7 +5,7 @@ h3. URI parameters
 
 |_.Name|_.Type|_.Required|_.Description|
 |id|number|true|Идентификатор, полученный при заведении заказа|
-|code|string|true|Код полученные через смс|
+|code|string|true|Код подтверждения|
 
 ----
 
@@ -18,3 +18,9 @@ h3. Confirmed
 
 |_.Name|_.Type|_.Required|_.Description|
 |id|number|true|Идентификатор для получения статуса заказа|
+
+h3. Коды ошибок
+
+|_.Code|_.Description|
+|-10007|Невалидный идентификатор заказа|
+|-10008|Невалидный код подтверждения|
