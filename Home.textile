@@ -18,7 +18,7 @@ h2. HTTP API v1.xx
 
 В этой секции приведен текущий статус API версии v1.xx. 
 
-|_.Method|_.URI|_.Status|_.Link|_.Since|
+|_.Method|_.URI|_.Status|_.Page Link|_.Since|
 |GET|/api/client/web/1.0/address/address|**experimental**|[[link|Поиск адреса]]|1.19|
 |GET|/api/client/web/1.0/address/point|**experimental**|[[link|Поиск адресной точки]]|1.19|
 |GET|/api/client/web/1.0/address/nearest|**experimental**|[[link|Поиск адреса по координатам]]|1.19|
