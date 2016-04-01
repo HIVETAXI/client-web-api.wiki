@@ -27,6 +27,7 @@ h2. HTTP API v1.xx
 |POST|/api/client/web/1.0/order/submit|**experimental**|[[link|Заведение заказа]]|1.19|
 |GET|/api/client/web/1.0/order/confirm|**experimental**|[[link|Подтверждение заказа]]|1.19|
 |GET|/api/client/web/1.0/order/status|**experimental**|[[link|Получение статуса заказа]]|1.19|
+|GET|/api/client/web/1.0/order/cancel|**experimental**|[[link|Отмена заказа]]|1.19|
 
 На страницах с детальным описанием запросов могут присутствовать дополнительные замечания по доступности функционала в зависимости от версии системы
 
