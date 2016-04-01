@@ -20,3 +20,9 @@ h3. Estimation
 
 |_.Name|_.Type|_.Required|_.Description|
 |total|number|true|Стоимость|
+
+h3. Path
+
+|_.Name|_.Type|_.Required|_.Description|
+|distance|number|true|Расстояние в метрах|
+|line|object "GeoJSON::LineString":http://geojson.org/geojson-spec.html#linestring|true|Точки маршрута|
