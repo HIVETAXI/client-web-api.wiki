@@ -6,6 +6,7 @@
 h3. SubmitRequest
 
 |_.Name|_.Type|_.Required|_.Description|
+|confirmationType|string|false|Как будет отправлен код подтверждения ("sms"/"voice", по-умолчанию - "sms")|
 |options|array number|true|Выбранные опции тарифа|
 |route|array [[Point|Поиск-адреса#point]]|true|Точки маршрута|
 |phone|string|true|Телефон для связи|
