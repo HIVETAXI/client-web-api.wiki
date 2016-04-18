@@ -24,7 +24,7 @@ h2. HTTP API v1.xx
 |GET|/api/client/web/1.0/address/nearest|**experimental**|[[link|Поиск адреса по координатам]]|1.19|
 |GET|/api/client/web/1.0/tariff/options|**experimental**|[[link|Получение опций тарифа]]|1.19|
 |POST|/api/client/web/1.0/order/estimate|**experimental**|[[link|Предварительная оценка заказа]]|1.19|
-|POST|/api/client/web/1.0/order/submit|**experimental**|[[link|Заведение заказа]]|1.19|
+|POST|/api/client/web/1.0/order/submit|**experimental**|[[link|Создание-закза]]|1.19|
 |GET|/api/client/web/1.0/order/confirm|**experimental**|[[link|Подтверждение заказа]]|1.19|
 |GET|/api/client/web/1.0/order/status|**experimental**|[[link|Получение статуса заказа]]|1.19|
 |GET|/api/client/web/1.0/order/cancel|**experimental**|[[link|Отмена заказа]]|1.19|
