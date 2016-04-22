@@ -1,3 +1,7 @@
+h1. **DEPRECATED**
+
+h2. Используйте [[Получение контекста API]].
+
 *Метод*: GET
 *URI*: /api/client/web/1.0/tariff/options
 
