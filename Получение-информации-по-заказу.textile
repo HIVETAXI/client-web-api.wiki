@@ -1,0 +1,29 @@
+*Метод*: GET
+*URI*: /api/client/web/1.0/order/info
+
+h3. URI parameters
+
+|_.Name|_.Type|_.Required|_.Description|
+|id|number|true|Идентификатор, полученный при подтверждении заказа|
+
+----
+
+h2. Ответ
+
+*Content-Type*: application/json; charset=utf-8
+*Body*: Объект OrderInfo.
+
+h3. OrderInfo
+
+|_.Name|_.Type|_.Required|_.Description|
+|route|array [[Address|Поиск-адреса#Address]]|true|Маршрут|
+|options|array number|true|Выбранные тарифные опции|
+|time|string|false|Время заказа (формат "ISO 8601":https://ru.wikipedia.org/wiki/ISO_8601: YYYY-MM-DDThh:mm:ss±hh:mm) (отсутствует, если на текущее)|
+|comment|string|false|Комментарий|
+|distance|number|false|Расстояние|
+|cost|number|false|Стоимость|
+
+h3. Коды ошибок
+
+|_.Code|_.Description|
+|-10007|Невалидный идентификатор заказа|
