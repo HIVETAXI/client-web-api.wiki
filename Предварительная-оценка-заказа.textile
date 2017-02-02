@@ -8,6 +8,7 @@ h3. EstimateRequest
 |_.Name|_.Type|_.Required|_.Description|
 |options|array number|true|Выбранные опции тарифа|
 |route|array [[Point|Поиск-адреса#point]]|true|Точки маршрута с координатами|
+|time|string|false|Время заказа (формат "ISO 8601":https://ru.wikipedia.org/wiki/ISO_8601: YYYY-MM-DDThh:mm:ss) (отсутствует, если на текущее)|
 
 ----
 
