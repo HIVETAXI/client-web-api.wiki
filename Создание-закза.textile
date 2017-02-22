@@ -1,5 +1,5 @@
 *Метод*: POST
-*URI*: /api/client/web/1.0/order/submit
+*URI*: /api/client/web/1.1/order/submit
 *Content-Type*: application/json; charset=utf-8
 *Body*: Объект SubmitRequest
 
@@ -8,7 +8,7 @@ h3. SubmitRequest
 |_.Name|_.Type|_.Required|_.Description|
 |confirmationType|string|false|Как будет отправлен код подтверждения ("sms"/"voice", по-умолчанию - "sms")|
 |options|array number|true|Выбранные опции тарифа|
-|route|array [[Point|Поиск-адреса#point]]|true|Точки маршрута|
+|route|array [[Address|Поиск-адреса#address]]|true|Точки маршрута|
 |phone|string|true|Телефон для связи|
 |time|string|false|Время заказа (формат "ISO 8601":https://ru.wikipedia.org/wiki/ISO_8601: YYYY-MM-DDThh:mm:ss±hh:mm) (отсутствует, если на текущее)|
 |comment|string|false|Комментарий к заказу|
