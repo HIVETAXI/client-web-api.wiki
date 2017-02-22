@@ -23,16 +23,10 @@ h2. Формат ответа
 *Content-Type*: application/json; charset=utf-8
 *Body*: Массив объектов [[Address|Поиск-адреса#Address]].
 
-
-
-
-
-
-
 h3. Address
 
 |_.Name|_.Type|_.Required|_.Description|
-|level|array [[AddressLevel|Поиск-адреса#AddressLevel]] |true|Адрес и его родители (в порядке от потомка к родителю)|
+|levels|array [[AddressLevel|Поиск-адреса#AddressLevel]] |true|Адрес и его родители (в порядке от потомка к родителю)|
 |priority|number|false|Приоритет|
 |center|object "GeoJSON::Point":http://geojson.org/geojson-spec.html#point|false|Координаты центра поселения|
 |point|object [[Point|Поиск-адреса#Point]] |false|Адресная точка с координатами|
@@ -40,10 +34,10 @@ h3. Address
 h3. AddressLevel
 
 |_.Name|_.Type|_.Required|_.Description|
-|id|number|true|ID адресного объекта|
+|id|number|false|ID адресного объекта|
 |type|number|true|Тип адресного объекта|
 |name|string|true|Имя адресного объекта|
-|prefix|string|true|Префикс имени адресного объекта|
+|prefix|string|false|Префикс имени адресного объекта|
 
 Типы:
 0 - Страна
@@ -58,7 +52,7 @@ h3. AddressLevel
 h3. Point
 
 |_.Name|_.Type|_.Required|_.Description|
-|id|number|true|ID адресной точки|
+|id|number|false|ID адресной точки|
 |info|object [[PointInfo|Поиск-адреса#PointInfo]]|true|Опциональные информационные данные по точке|
 |coordinates|object "GeoJSON::Point":http://geojson.org/geojson-spec.html#point|false|Координаты|
 
