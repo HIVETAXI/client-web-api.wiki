@@ -21,6 +21,7 @@ h2. HTTP API v1.xx
 
 |_.Method|_.URI|_.Status|_.Page Link|_.Since|
 |GET|/api/client/mobile/1.0/context|**stable**|[[link|Получение контекста API]]|1.19|
+|GET|/api/client/mobile/1.0/fare|**candidat**|[[link|Получение тарифа]]|2.34.0|
 |GET|/api/client/web/1.0/address/address|**stable**|[[link|Поиск адреса]]|1.19|
 |GET|/api/client/web/1.0/address/point|**stable**|[[link|Поиск адресной точки]]|1.19|
 |GET|/api/client/web/1.0/address/nearest|**stable**|[[link|Поиск адреса по координатам]]|1.19|
